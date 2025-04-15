@@ -12,7 +12,7 @@ Please fill out the [Contact Form](<https://tally.so/r/mVxqYJ>) on the website.
 
 ## Handy Links
 
-![Contact hyperlinks on About dialog](<lib/ContactLinks.png>)
+![Contact hyperlinks on About dialog](<lib/ContactLinks.jpg>)
 
 Figure 1: The About dialog includes hyperlinks for your convenience.
 

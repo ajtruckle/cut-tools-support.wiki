@@ -10,15 +10,45 @@ Cut-Tools includes a dedicated **menu** and **ribbon** which includes all availa
 
 ## Ribbon
 
-![Image](<lib/RibbonMap.png>)
+![Custom Ribbon](<lib/Ribbon.png>)
 
-Figure 1: Hover the mouse over each tool on the ribbon to learn more.
+* [Lines and Arcs Ribbon Panel ](<lines-and-arcs-ribbon-panel>)
+
+  * [Draw Multiline](<draw-multiline>)&nbsp;
+  * [Draw Cut with multiple Gaps](<draw-cut-with-multiple-gaps>)&nbsp;
+  * [Draw Single Cut](<draw-single-cut>)&nbsp;
+
+* [Borders Ribbon Panel](<borders-ribbon-panel>)&nbsp;
+
+  * [Draw Border](<draw-border>)&nbsp;
+  * [Draw Dimensions and Register Marks](<draw-dimensions-register-marks>)&nbsp;
+  * [Draw Dimensions](<draw-dimensions>)&nbsp;
+  * [Draw Registration Marks](<draw-registration-marks>)&nbsp;
+
+* [Text Ribbon Panel](<text-ribbon-panel>)&nbsp;
+
+  * [Insert Material](<insert-material>)&nbsp;
+  * [Edit Materials](<edit-materials>)&nbsp;
+
+* [Miscellaneous Ribbon Panel](<miscellaneous-ribbon-panel>)&nbsp;
+
+  * [Show Extents](<show-extents>)&nbsp;
+  * [Add Glue Hatches](<add-glue-hatches>)&nbsp;
+  * [Create New Viewport](<create-new-viewport>)&nbsp;
+
+* [File Operations Ribbon Panel](<file-operations-ribbon-panel>)&nbsp;
+
+  * [Save to DXF](<save-to-dxf>)&nbsp;
+
+* [About Ribbon Panel](<about-ribbon-panel>)&nbsp;
+
+  * [About Cut-Tools](<about-cut-tools>)&nbsp;
 
 ## Menu
 
 ![Menu](<lib/Menu.png>)
 
-Figure 2: Custom Menu
+Figure 1: Custom Menu
 
 ***
 

@@ -15,6 +15,7 @@
     - [Draw Dimensions](<draw-dimensions>)
     - [Draw Dimensions and Register Marks](<draw-dimensions-register-marks>)
     - [Draw Registration Marks](<draw-registration-marks>)
+    - [Draw Counters](<draw-counters>)
   - [Text Ribbon Panel](<text-ribbon-panel>)
     - [Edit Materials](<edit-materials>)
     - [Insert Material](<insert-material>)

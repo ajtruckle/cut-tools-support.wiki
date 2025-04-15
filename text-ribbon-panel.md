@@ -13,7 +13,7 @@
 
 ***
 
-| [Previous Topic](<draw-registration-marks>) | [Next Topic](<edit-materials>) |
+| [Previous Topic](<draw-counters>) | [Next Topic](<edit-materials>) |
 | --- | ---: |
 
 

@@ -23,7 +23,7 @@ Figure 1: Example of drawing Registration Marks
 
 ***
 
-| [Previous Topic](<draw-dimensions-register-marks>) | [Next Topic](<text-ribbon-panel>) |
+| [Previous Topic](<draw-dimensions-register-marks>) | [Next Topic](<draw-counters>) |
 | --- | ---: |
 
 

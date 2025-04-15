@@ -4,6 +4,16 @@
 
 * Implement TS\_DRAWCOUNTERS routine.
 
+## ![New Version Icon](<lib/IconNew.png>)Version 1.10.0.0 (Released: 15-04-2025)
+
+## ![New Version Icon](<lib/IconNew.png>)Version 1.9.0.2 (Released: 29-10-2024)
+
+## ![New Version Icon](<lib/IconNew.png>)Version 1.9.0.0 (Released: 15-04-2024)
+
+## ![New Version Icon](<lib/IconNew.png>)Version 1.8.0.1 (Released: 28-02-2024)
+
+## ![New Version Icon](<lib/IconNew.png>)Version 1.8.0.0 (Released: 27-12-2023)
+
 ## ![New Version Icon](<lib/IconNew.png>)Version 1.7.2.4 (Released: 18-02-2022)
 
 * Updated [Add Glue Hatches](<add-glue-hatches>) to support pre-selection set.

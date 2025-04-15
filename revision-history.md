@@ -34,7 +34,7 @@
 
 ## ![New Version Icon](<lib/IconNew.png>)Version 1.7.2.2 (Released: 10-10-2021)
 
-* Initial support for Shareware Limitations. Most of the commands can now be *run a total of 30 times* or over a period of *30 days*. Whichever *occurs last*. Then you will need to purchase a [license](<licensing>) to continue using the software.
+* Initial support for Shareware Limitations. Most of the commands can now be *run a total of 30 times* or over a period of *30 days*. Whichever *occurs last*. Then you will need to purchase a license to continue using the software.
 
 ## ![New Version Icon](<lib/IconNew.png>)Version 1.7.2.1 (Released: 06-10-2021)
 
@@ -44,7 +44,7 @@
 ## ![New Version Icon](<lib/IconNew.png>)Version 1.7.2.0 (Released: 05-10-2021)
 
 * Resolved an issue with the [Save to DXF](<save-to-dxf>) command where the initial view would not be set correctly in the new DXF file where it included rotated dimensions. This issue only affected BricsCAD.
-* Initial support for [Licensing](<licensing>) (new commands [TS\_DISPLAYUID](<command-index#TS\_DISPLAYUID>) and [TS\_DISPLAYLICENSE](<command-index#TS\_DISPLAYLICENSE>)).
+* Initial support for Licensing (new commands [TS\_DISPLAYUID](<command-index#TS\_DISPLAYUID>) and [TS\_DISPLAYLICENSE](<command-index#TS\_DISPLAYLICENSE>)).
 * Initial support for **BricsCAD V22**.
 
 ## ![New Version Icon](<lib/IconNew.png>)Version 1.7.1.0 (Released: 30-09-2021)

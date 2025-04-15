@@ -53,7 +53,7 @@ If so, then please [Contact](<contact-information>) TruckleSoft\!
 
 ***
 
-| [Previous Topic](<Cut-ToolsbyTruckleSoft>) | [Next Topic](<licensing>) |
+| [Previous Topic](<Cut-ToolsbyTruckleSoft>) | [Next Topic](<command-index>) |
 | --- | ---: |
 
 

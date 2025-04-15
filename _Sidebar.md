@@ -3,7 +3,6 @@
 ## Table of contents
 
 - [Introduction](<introduction>)
-- [Licensing](<licensing>)
 - [Command Index](<command-index>)
   - [Load Menu and Ribbon](<load-menu-and-ribbon>)
   - [Unload Menu and Ribbon](<unload-menu-and-ribbon>)

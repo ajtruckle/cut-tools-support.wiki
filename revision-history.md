@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IconNew.png>)Version 1.10.0.0 (Released: 15-04-2025)
+
+* Implement TS\_DRAWCOUNTERS routine.
+
 ## ![New Version Icon](<lib/IconNew.png>)Version 1.7.2.4 (Released: 18-02-2022)
 
 * Updated [Add Glue Hatches](<add-glue-hatches>) to support pre-selection set.

@@ -1,1 +1,32 @@
-Welcome to the cut-tools-support wiki!
+# Cut-Tools by TruckleSoft
+
+## Table of contents
+
+- [Introduction](<introduction.md>)
+- [Shareware Limitations](<shareware-limitations.md>)
+- [Licensing](<licensing.md>)
+- [Command Index](<command-index.md>)
+  - [Load Menu and Ribbon](<load-menu-and-ribbon.md>)
+  - [Unload Menu and Ribbon](<unload-menu-and-ribbon.md>)
+  - [Lines and Arcs Ribbon Panel](<lines-and-arcs-ribbon-panel.md>)
+    - [Draw Cut with multiple Gaps](<draw-cut-with-multiple-gaps.md>)
+    - [Draw Multiline](<draw-multiline.md>)
+    - [Draw Single Cut](<draw-single-cut.md>)
+  - [Borders Ribbon Panel](<borders-ribbon-panel.md>)
+    - [Draw Border](<draw-border.md>)
+    - [Draw Dimensions](<draw-dimensions.md>)
+    - [Draw Dimensions and Register Marks](<draw-dimensions-register-marks.md>)
+    - [Draw Registration Marks](<draw-registration-marks.md>)
+  - [Text Ribbon Panel](<text-ribbon-panel.md>)
+    - [Edit Materials](<edit-materials.md>)
+    - [Insert Material](<insert-material.md>)
+  - [Miscellaneous Ribbon Panel](<miscellaneous-ribbon-panel.md>)
+    - [Add Glue Hatches](<add-glue-hatches.md>)
+    - [Create New Viewport](<create-new-viewport.md>)
+    - [Show Extents](<show-extents.md>)
+  - [File Operations Ribbon Panel](<file-operations-ribbon-panel.md>)
+    - [Save to DXF](<save-to-dxf.md>)
+  - [About Ribbon Panel](<about-ribbon-panel.md>)
+    - [About Cut-Tools](<about-cut-tools.md>)
+- [Revision History](<revision-history.md>)
+- [Contact Information](<contact-information.md>)

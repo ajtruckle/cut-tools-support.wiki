@@ -4,7 +4,7 @@
 
 &nbsp;
 
-Please fill out the [Contact Form](<https://www.trucklesoft.co.uk/contact/>) on the website.
+Please fill out the [Contact Form](<https://tally.so/r/mVxqYJ>) on the website.
 
 &nbsp;
 

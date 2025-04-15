@@ -27,7 +27,7 @@
 ### ![New Version Icon](<lib/IconNew.png>)Version 1.7.2.2 (Released: 10-10-2021)
 
 * &nbsp;
-  * Initial support for [Shareware Limitations](<shareware-limitations>). Most of the commands can now be *run a total of 30 times* or over a period of *30 days*. Whichever *occurs last*. Then you will need to purchase a [license](<licensing>) to continue using the software.
+  * Initial support for Shareware Limitations. Most of the commands can now be *run a total of 30 times* or over a period of *30 days*. Whichever *occurs last*. Then you will need to purchase a [license](<licensing>) to continue using the software.
 
 ***
 

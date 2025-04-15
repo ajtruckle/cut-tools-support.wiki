@@ -3,7 +3,6 @@
 ## Table of contents
 
 - [Introduction](<introduction>)
-- [Shareware Limitations](<shareware-limitations>)
 - [Licensing](<licensing>)
 - [Command Index](<command-index>)
   - [Load Menu and Ribbon](<load-menu-and-ribbon>)

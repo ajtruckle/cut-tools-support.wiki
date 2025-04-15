@@ -2,7 +2,7 @@
 
 # Licensing
 
-You need to purchase a license if you want to keep using Cut-Tools after the [trial period](<shareware-limitations>) is over.
+You need to purchase a license if you want to keep using Cut-Tools after the trial period is over.
 
 ![More Information ribbon panel](<lib/RibbonMoreInfo.png>)
 
@@ -66,7 +66,7 @@ Type **TS\_DISPLAYLICENSE** (or select it from the menu / ribbon) to display the
 
 ***
 
-| [Previous Topic](<shareware-limitations>) | [Next Topic](<command-index>) |
+| [Previous Topic](<introduction>) | [Next Topic](<command-index>) |
 | --- | ---: |
 
 

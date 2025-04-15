@@ -30,7 +30,7 @@ Figure 1: Draw Cut with Gaps Dialog
 
 ***
 
-| [Previous Topic](<lines-and-arcs-ribbon-panel.md>) | [Next Topic](<draw-multiline.md>) |
+| [Previous Topic](<lines-and-arcs-ribbon-panel>) | [Next Topic](<draw-multiline>) |
 | --- | ---: |
 
 

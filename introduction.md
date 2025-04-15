@@ -4,9 +4,9 @@
 
 Cut-Tools is a handful of commands to aid in the creation of geometry for 2D Profile cutting using cutter / plotters, CNC routers and lasers. We hope that these tools can be useful for your business.
 
-* [Supported CAD Platforms](<introduction.md#SUPPORTED\_CAD\_PLATFORMS>)
-* [User Interface](<introduction.md#USER\_INTERFACE>)
-* [Summary](<introduction.md#SUMMARY>)
+* [Supported CAD Platforms](<introduction#SUPPORTED\_CAD\_PLATFORMS>)
+* [User Interface](<introduction#USER\_INTERFACE>)
+* [Summary](<introduction#SUMMARY>)
 
 ***
 
@@ -24,13 +24,13 @@ The tools can be installed in three leading CAD software environments:
 
 Are you a CAD operator who prefers to use the **menu**? Or **ribbon**? Or **command line**? You will be pleased to know that Cut-Tools comes complete with a rich user interface.
 
-* It has a custom [ribbon](<load-menu-and-ribbon.md#RIBBON>):
+* It has a custom [ribbon](<load-menu-and-ribbon#RIBBON>):
 
 ![Custom Ribbon](<lib/Ribbon.png>)
 
 Figure 1: Custom ribbon with access to most of the tools
 
-* It has a custom [menu](<load-menu-and-ribbon.md#MENU>):
+* It has a custom [menu](<load-menu-and-ribbon#MENU>):
 
 ![Image](<lib/Menu.png>)
 
@@ -47,13 +47,13 @@ Figure 2: Custom Menu
 * Could these tools be tweaked with new options to fit your company requirements?
 * Could an additional tool be developed to meet your specific needs?
 
-If so, then please [Contact](<contact-information.md>) TruckleSoft\!
+If so, then please [Contact](<contact-information>) TruckleSoft\!
 
 &nbsp;
 
 ***
 
-| [Previous Topic](<Cut-ToolsbyTruckleSoft.md>) | [Next Topic](<shareware-limitations.md>) |
+| [Previous Topic](<Cut-ToolsbyTruckleSoft>) | [Next Topic](<shareware-limitations>) |
 | --- | ---: |
 
 

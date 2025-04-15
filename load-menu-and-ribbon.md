@@ -36,7 +36,7 @@ Cut-Tools includes a **rich user interface** and you can access the available to
 
 ***
 
-| [Previous Topic](<command-index.md>) | [Next Topic](<unload-menu-and-ribbon.md>) |
+| [Previous Topic](<command-index>) | [Next Topic](<unload-menu-and-ribbon>) |
 | --- | ---: |
 
 

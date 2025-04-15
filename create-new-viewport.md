@@ -48,7 +48,7 @@ The command will try to setup the *plot settings* automatically for you.
 
 ***
 
-| [Previous Topic](<add-glue-hatches.md>) | [Next Topic](<show-extents.md>) |
+| [Previous Topic](<add-glue-hatches>) | [Next Topic](<show-extents>) |
 | --- | ---: |
 
 

@@ -6,13 +6,13 @@
 
 ## Available Tools
 
-* [Save to DXF](<save-to-dxf.md>)&nbsp;
+* [Save to DXF](<save-to-dxf>)&nbsp;
 
 &nbsp;
 
 ***
 
-| [Previous Topic](<show-extents.md>) | [Next Topic](<save-to-dxf.md>) |
+| [Previous Topic](<show-extents>) | [Next Topic](<save-to-dxf>) |
 | --- | ---: |
 
 

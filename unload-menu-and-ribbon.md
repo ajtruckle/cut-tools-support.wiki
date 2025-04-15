@@ -8,7 +8,7 @@ You can unload the **menu** and **ribbon** from your user interface by typing th
 
 ***
 
-| [Previous Topic](<load-menu-and-ribbon.md>) | [Next Topic](<lines-and-arcs-ribbon-panel.md>) |
+| [Previous Topic](<load-menu-and-ribbon>) | [Next Topic](<lines-and-arcs-ribbon-panel>) |
 | --- | ---: |
 
 

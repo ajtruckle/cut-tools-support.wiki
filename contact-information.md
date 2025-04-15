@@ -20,7 +20,7 @@ Figure 1: The About dialog includes hyperlinks for your convenience.
 
 ***
 
-| [Previous Topic](<revision-history.md>) | Next Topic |
+| [Previous Topic](<revision-history>) | Next Topic |
 | --- | ---: |
 
 

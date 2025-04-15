@@ -20,7 +20,7 @@ Figure 1: About Dialog
 
 ***
 
-| [Previous Topic](<about-ribbon-panel.md>) | [Next Topic](<revision-history.md>) |
+| [Previous Topic](<about-ribbon-panel>) | [Next Topic](<revision-history>) |
 | --- | ---: |
 
 

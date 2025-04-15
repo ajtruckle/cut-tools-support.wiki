@@ -4,7 +4,7 @@
 
 Use this command to insert **material text** into your drawing at the **specified location**.
 
-![Notes icon](<lib/IconNote.png>)Cut-Tools comes with a default **Materials Database** with several material groups and materials for you to choose from. You can [customize](<edit-materials.md>) it as required.
+![Notes icon](<lib/IconNote.png>)Cut-Tools comes with a default **Materials Database** with several material groups and materials for you to choose from. You can [customize](<edit-materials>) it as required.
 
 &nbsp;
 
@@ -49,7 +49,7 @@ At the time of writing the text entities have the following properties:
 
 ***
 
-| [Previous Topic](<edit-materials.md>) | [Next Topic](<miscellaneous-ribbon-panel.md>) |
+| [Previous Topic](<edit-materials>) | [Next Topic](<miscellaneous-ribbon-panel>) |
 | --- | ---: |
 
 

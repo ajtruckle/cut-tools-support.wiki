@@ -6,8 +6,8 @@ Add dimensions and register marks to the selected rectangle. This command is a c
 
 &nbsp;
 
-* [Draw Dimensions](<draw-dimensions.md>)&nbsp;
-* [Draw Registration Marks](<draw-registration-marks.md>)&nbsp;
+* [Draw Dimensions](<draw-dimensions>)&nbsp;
+* [Draw Registration Marks](<draw-registration-marks>)&nbsp;
 
 &nbsp;
 
@@ -30,7 +30,7 @@ Figure 1: Example of Drawing Dimensions and Registration Marks
 
 ***
 
-| [Previous Topic](<draw-dimensions.md>) | [Next Topic](<draw-registration-marks.md>) |
+| [Previous Topic](<draw-dimensions>) | [Next Topic](<draw-registration-marks>) |
 | --- | ---: |
 
 

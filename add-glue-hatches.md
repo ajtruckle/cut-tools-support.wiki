@@ -47,7 +47,7 @@ The HATCH entities that are created have the following properties:
 
 ***
 
-| [Previous Topic](<miscellaneous-ribbon-panel.md>) | [Next Topic](<create-new-viewport.md>) |
+| [Previous Topic](<miscellaneous-ribbon-panel>) | [Next Topic](<create-new-viewport>) |
 | --- | ---: |
 
 

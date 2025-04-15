@@ -6,16 +6,16 @@
 
 ## Available Tools
 
-* [Draw Border](<draw-border.md>)&nbsp;
-* [Draw Dimensions and Register Marks](<draw-dimensions-register-marks.md>)&nbsp;
-* [Draw Dimensions](<draw-dimensions.md>)&nbsp;
-* [Draw Registration Marks](<draw-registration-marks.md>)&nbsp;
+* [Draw Border](<draw-border>)&nbsp;
+* [Draw Dimensions and Register Marks](<draw-dimensions-register-marks>)&nbsp;
+* [Draw Dimensions](<draw-dimensions>)&nbsp;
+* [Draw Registration Marks](<draw-registration-marks>)&nbsp;
 
 &nbsp;
 
 ***
 
-| [Previous Topic](<draw-single-cut.md>) | [Next Topic](<draw-border.md>) |
+| [Previous Topic](<draw-single-cut>) | [Next Topic](<draw-border>) |
 | --- | ---: |
 
 

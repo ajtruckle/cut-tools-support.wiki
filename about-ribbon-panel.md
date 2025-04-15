@@ -6,16 +6,16 @@
 
 ## Available Tools
 
-* [About Cut-Tools](<about-cut-tools.md>)
-* [Display UID](<command-index.md#TS\_DISPLAYUID>)
-* [Display License](<command-index.md#TS\_DISPLAYLICENSE>)
-* [Help](<command-index.md#TS\_DISPLAYHELP>)
+* [About Cut-Tools](<about-cut-tools>)
+* [Display UID](<command-index#TS\_DISPLAYUID>)
+* [Display License](<command-index#TS\_DISPLAYLICENSE>)
+* [Help](<command-index#TS\_DISPLAYHELP>)
 
 &nbsp;
 
 ***
 
-| [Previous Topic](<save-to-dxf.md>) | [Next Topic](<about-cut-tools.md>) |
+| [Previous Topic](<save-to-dxf>) | [Next Topic](<about-cut-tools>) |
 | --- | ---: |
 
 

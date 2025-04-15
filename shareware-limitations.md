@@ -19,11 +19,11 @@ You can continue to use each command until:
 
 ***
 
-| [Previous Topic](<introduction.md>) | [Next Topic](<licensing.md>) |
+| [Previous Topic](<introduction>) | [Next Topic](<licensing>) |
 | --- | ---: |
 
 
-[](<licensing.md>)
+[](<licensing>)
 
 &nbsp;
 

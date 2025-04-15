@@ -1,32 +1,40 @@
-# Cut-Tools by TruckleSoft
+# Command Index
 
-## Table of contents
+# Command Index
 
-- [Introduction](<introduction.md>)
-- [Shareware Limitations](<shareware-limitations.md>)
-- [Licensing](<licensing.md>)
-- [Command Index](<command-index.md>)
-  - [Load Menu and Ribbon](<load-menu-and-ribbon.md>)
-  - [Unload Menu and Ribbon](<unload-menu-and-ribbon.md>)
-  - [Lines and Arcs Ribbon Panel](<lines-and-arcs-ribbon-panel.md>)
-    - [Draw Cut with multiple Gaps](<draw-cut-with-multiple-gaps.md>)
-    - [Draw Multiline](<draw-multiline.md>)
-    - [Draw Single Cut](<draw-single-cut.md>)
-  - [Borders Ribbon Panel](<borders-ribbon-panel.md>)
-    - [Draw Border](<draw-border.md>)
-    - [Draw Dimensions](<draw-dimensions.md>)
-    - [Draw Dimensions and Register Marks](<draw-dimensions-register-marks.md>)
-    - [Draw Registration Marks](<draw-registration-marks.md>)
-  - [Text Ribbon Panel](<text-ribbon-panel.md>)
-    - [Edit Materials](<edit-materials.md>)
-    - [Insert Material](<insert-material.md>)
-  - [Miscellaneous Ribbon Panel](<miscellaneous-ribbon-panel.md>)
-    - [Add Glue Hatches](<add-glue-hatches.md>)
-    - [Create New Viewport](<create-new-viewport.md>)
-    - [Show Extents](<show-extents.md>)
-  - [File Operations Ribbon Panel](<file-operations-ribbon-panel.md>)
-    - [Save to DXF](<save-to-dxf.md>)
-  - [About Ribbon Panel](<about-ribbon-panel.md>)
-    - [About Cut-Tools](<about-cut-tools.md>)
-- [Revision History](<revision-history.md>)
-- [Contact Information](<contact-information.md>)
+Here is a complete list (A - Z) of all the commands that are available in Cut-Tools.
+
+&nbsp;
+
+| **Command** | **Description** |
+| --- | --- |
+| [TS\_ABOUT](<about-cut-tools>) | Displays version information about Cut-Tools |
+| [TS\_ADDGLUEHATCHES](<add-glue-hatches>) | Add front / reverse hatch objects to selected polylines |
+| [TS\_CUTTER](<draw-multiline>) | Create multiline entities from arc / line entities |
+| [TS\_CUTWITHGAPS](<draw-cut-with-multiple-gaps>) | Creates a cut line / arc with the specified number of gaps |
+| [TS\_DISPLAYEXTENTS](<show-extents>) | Displays the width and height of entities for the selection set |
+| TS\_DISPLAYHELP | Displays this help documentation. |
+| [TS\_DISPLAYLICENSE](<licensing#DISPLAY>) | Displays the available license information in a popup window |
+| TS\_DISPLAYONLINEHELP | Displays this help documentation using your internet browser |
+| [TS\_DISPLAYUID](<licensing#DISPLAYUID>) | Displays the unique ID (UID) for Cut-Tools |
+| [TS\_DRAWBORDER](<draw-border>) | Create a border around a selected set of entities |
+| [TS\_DRAWDIMENSIONS](<draw-dimensions>) | Add dimensions to the selected rectangle |
+| [TS\_DRAWDIMSANDREG](<draw-dimensions-register-marks>) | Add dimensions and register marks to the selected rectangle |
+| [TS\_DRAWREGISTRATIONS](<draw-registration-marks>) | Add registration marks to the selected rectangle |
+| [TS\_EDITMATERIALS](<edit-materials>) | Manage the Material Groups database |
+| [TS\_INSERTCUT](<draw-single-cut>) | Draw a single cut line with the specified length |
+| [TS\_INSERTMATERIAL](<insert-material>) | Insert predefined material text based on user properties |
+| [TS\_LOADRIBBON](<load-menu-and-ribbon>) | Loads the Cut-Tools menu and ribbon |
+| [TS\_NEWVP](<create-new-viewport>) | Creates a new layout with 1:1 viewport for your selected entities |
+| [TS\_SAVEASDXF](<save-to-dxf>) | Save selected entities to DXF and optionally rotate / mirror with new 0,0,0 origin |
+| [TS\_UNLOADRIBBON](<unload-menu-and-ribbon>) | Unloads the Cut-Tools menu and ribbon |
+
+
+&nbsp;
+
+***
+
+| [Previous Topic](<licensing>) | [Next Topic](<load-menu-and-ribbon>) |
+| --- | ---: |
+
+

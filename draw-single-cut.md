@@ -27,7 +27,7 @@ Draw a single cut line with the specified length.
 
 ***
 
-| [Previous Topic](<draw-multiline.md>) | [Next Topic](<borders-ribbon-panel.md>) |
+| [Previous Topic](<draw-multiline>) | [Next Topic](<borders-ribbon-panel>) |
 | --- | ---: |
 
 

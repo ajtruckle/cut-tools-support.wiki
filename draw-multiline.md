@@ -50,7 +50,7 @@ Use this set of options to specify how the actual line segments are created.
 
 ***
 
-| [Previous Topic](<draw-cut-with-multiple-gaps.md>) | [Next Topic](<draw-single-cut.md>) |
+| [Previous Topic](<draw-cut-with-multiple-gaps>) | [Next Topic](<draw-single-cut>) |
 | --- | ---: |
 
 

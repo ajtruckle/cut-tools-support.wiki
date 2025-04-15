@@ -22,7 +22,7 @@ Figure 1: Display Extents on the Status Bar
 
 ***
 
-| [Previous Topic](<create-new-viewport.md>) | [Next Topic](<file-operations-ribbon-panel.md>) |
+| [Previous Topic](<create-new-viewport>) | [Next Topic](<file-operations-ribbon-panel>) |
 | --- | ---: |
 
 

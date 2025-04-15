@@ -31,7 +31,7 @@ Figure 1: Edit Materials Dialog
 
 ***
 
-| [Previous Topic](<text-ribbon-panel.md>) | [Next Topic](<insert-material.md>) |
+| [Previous Topic](<text-ribbon-panel>) | [Next Topic](<insert-material>) |
 | --- | ---: |
 
 

@@ -36,7 +36,7 @@ Figure 1: Save as DXF Dialog
 
 ### How to Use
 
-1. *Optionally* select a *set of entities* before starting the command (see [Layers to include](<save-to-dxf.md#LAYERS\_TO\_INCLUDE>)).
+1. *Optionally* select a *set of entities* before starting the command (see [Layers to include](<save-to-dxf#LAYERS\_TO\_INCLUDE>)).
 1. **Start** the command.
 1. Select the **layers** you want to include.
 1. Set the **output folder**.
@@ -57,7 +57,7 @@ The entities will be processed in the following order:&nbsp; Move / Mirror / *Ro
 
 ***
 
-| [Previous Topic](<file-operations-ribbon-panel.md>) | [Next Topic](<about-ribbon-panel.md>) |
+| [Previous Topic](<file-operations-ribbon-panel>) | [Next Topic](<about-ribbon-panel>) |
 | --- | ---: |
 
 

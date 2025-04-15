@@ -23,7 +23,7 @@ Figure 1: Example of drawing Dimensions
 
 ***
 
-| [Previous Topic](<draw-border.md>) | [Next Topic](<draw-dimensions-register-marks.md>) |
+| [Previous Topic](<draw-border>) | [Next Topic](<draw-dimensions-register-marks>) |
 | --- | ---: |
 
 

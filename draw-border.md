@@ -28,7 +28,7 @@ Figure 1: Draw Border Dialog
 
 | **Setting** | **Description** |
 | --- | --- |
-| **Type of Border** | The following **border** types are supported:&nbsp; *Equal Margins* (this enables the [All Margins](<draw-border.md#ALL\_MARGINS>) setting) *Individual Margins* (this enables the [Left](<draw-border.md#LEFT>) / [Right](<draw-border.md#RIGHT>) / [Top](<draw-border.md#TOP>) / [Bottom](<draw-border.md#BOTTOM>) settings) *Shrink to Fit* *Align to Bottom* (this enables the [Bottom](<draw-border.md#BOTTOM>) settings) |
+| **Type of Border** | The following **border** types are supported:&nbsp; *Equal Margins* (this enables the [All Margins](<draw-border#ALL\_MARGINS>) setting) *Individual Margins* (this enables the [Left](<draw-border#LEFT>) / [Right](<draw-border#RIGHT>) / [Top](<draw-border#TOP>) / [Bottom](<draw-border#BOTTOM>) settings) *Shrink to Fit* *Align to Bottom* (this enables the [Bottom](<draw-border#BOTTOM>) settings) |
 | **Radius** | Specify the size of the radius you would like to use for the corners of the border. ![Notes icon](<lib/IconNote.png>)Use a value of 0 if you do not want to include curved corners. |
 | **Width** | Specify the **width** for the new border. Any *margin* values will be *added* to this value. |
 | **Height** | Specify the **height** for the new border. Any *margin* values will be *added* to this value. |
@@ -50,7 +50,7 @@ Figure 1: Draw Border Dialog
 
 ***
 
-| [Previous Topic](<borders-ribbon-panel.md>) | [Next Topic](<draw-dimensions.md>) |
+| [Previous Topic](<borders-ribbon-panel>) | [Next Topic](<draw-dimensions>) |
 | --- | ---: |
 
 

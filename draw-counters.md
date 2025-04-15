@@ -4,22 +4,24 @@
 
 ![Draw Counters Window](<lib/DrawCounters.png>)
 
-Use the **Draw Counters** dialog to specify parameters for generating counter shapes based on selected rules and material thickness.
+The **Draw Counters** dialog allows you to configure parameters for placing counters in your drawing based on rule type and material thickness.
 
 ### Settings
 
 * **Material Thickness**\
-Select the thickness of the material from the dropdown. This value is used in conjunction with the rule type to calculate counter dimensions
+Enter or select the material thickness. This value is used when calculating appropriate counter dimensions.
 * **Rule**\
-Choose the rule type:
+Choose the rule type to match the crease rule in your design:
 
-  * **&#50;pt** – Standard rule height for most jobs.
-  * **&#51;pt** – Taller rule used in heavy-duty or specialty applications.
+  * **&#50;pt** – Standard rule height.
+  * **&#51;pt** – Taller rule, used for specific materials or stronger creasing needs.
 
-* **Counter Width / Offset**\
-These fields define the width and offset of the counters. You can either enter them manually or use the **Calculate** button to automatically compute values based on the material and rule selection.
+* **Counter Width**\
+This defines the width of each counter. You can manually enter a value or use the **Calculate** button to automatically set it based on the selected material thickness and rule.
+* **Counter Offset**\
+This value defines the distance the counter is offset from the crease rule. It must be entered manually.
 * **Min. Crease Length**\
-Specifies the minimum length of a crease for which a counter should be drawn. Counters will not be generated for crease lines shorter than this value.
+The minimum length a crease must have to be considered for counter generation. Default value is **10.0** units. Shorter crease lines will be ignored.
 
 ### Actions
 

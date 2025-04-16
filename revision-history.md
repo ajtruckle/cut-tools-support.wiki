@@ -2,7 +2,7 @@
 
 ## ![New Version Icon](<lib/IconNew.png>)Version 1.10.0.0 (Released: 15-04-2025)
 
-* Implement TS\_DRAWCOUNTERS routine.
+* Implement [TS\_DRAWCOUNTERS](<draw-counters>) routine.
 
 ## ![New Version Icon](<lib/IconNew.png>)Version 1.10.0.0 (Released: 15-04-2025)
 

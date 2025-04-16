@@ -47,7 +47,7 @@ Figure 2: Custom Menu
 * Could these tools be tweaked with new options to fit your company requirements?
 * Could an additional tool be developed to meet your specific needs?
 
-If so, then please [Contact](<contact-information>) TruckleSoft\!
+If so, then please [Contact](<ContactInformation>) TruckleSoft\!
 
 &nbsp;
 

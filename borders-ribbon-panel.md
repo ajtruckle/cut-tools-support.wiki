@@ -10,6 +10,7 @@
 * [Draw Dimensions and Register Marks](<draw-dimensions-register-marks>)&nbsp;
 * [Draw Dimensions](<draw-dimensions>)&nbsp;
 * [Draw Registration Marks](<draw-registration-marks>)&nbsp;
+* [Draw Counters](<draw-counters>)&nbsp;
 
 &nbsp;
 

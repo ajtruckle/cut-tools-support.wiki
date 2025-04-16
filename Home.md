@@ -16,6 +16,7 @@ Here is a complete list (A - Z) of all the commands that are available in Cut-To
 | TS\_DISPLAYHELP | Displays this help documentation. |
 | TS\_DISPLAYONLINEHELP | Displays this help documentation using your internet browser |
 | [TS\_DRAWBORDER](<draw-border>) | Create a border around a selected set of entities |
+| [TS\_DRAWCOUNTERS](<draw-counters>) | Creates counters on a selected set of entities. Configure settings include rule type, material thickness, and dimensions. |
 | [TS\_DRAWDIMENSIONS](<draw-dimensions>) | Add dimensions to the selected rectangle |
 | [TS\_DRAWDIMSANDREG](<draw-dimensions-register-marks>) | Add dimensions and register marks to the selected rectangle |
 | [TS\_DRAWREGISTRATIONS](<draw-registration-marks>) | Add registration marks to the selected rectangle |

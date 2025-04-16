@@ -28,4 +28,4 @@
   - [About Ribbon Panel](<about-ribbon-panel>)
     - [About Cut-Tools](<about-cut-tools>)
 - [Revision History](<revision-history>)
-- [Contact Information](<ContactInformation>)
+- [Contact Information](<contact-information>)

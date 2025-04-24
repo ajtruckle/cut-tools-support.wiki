@@ -6,14 +6,14 @@
 
 ## Available Tools
 
-* [Insert Material](<insert-material>)&nbsp;
-* [Edit Materials](<edit-materials>)&nbsp;
+* [Edit Materials](<edit-materials>)
+* [Insert Material](<insert-material>)
 
 &nbsp;
 
 ***
 
-| [Previous Topic](<draw-counters>) | [Next Topic](<edit-materials>) |
+| [Previous Topic](<draw-registration-marks>) | [Next Topic](<edit-materials>) |
 | --- | ---: |
 
 

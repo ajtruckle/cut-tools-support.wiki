@@ -6,11 +6,10 @@
 
 ## Available Tools
 
-* [Draw Border](<draw-border>)&nbsp;
-* [Draw Dimensions and Register Marks](<draw-dimensions-register-marks>)&nbsp;
-* [Draw Dimensions](<draw-dimensions>)&nbsp;
-* [Draw Registration Marks](<draw-registration-marks>)&nbsp;
-* [Draw Counters](<draw-counters>)&nbsp;
+* [Draw Border](<draw-border>)
+* [Draw Dimensions](<draw-dimensions>)
+* [Draw Dimensions and Register Marks](<draw-dimensions-register-marks>)
+* [Draw Registration Marks](<draw-registration-marks>)
 
 &nbsp;
 

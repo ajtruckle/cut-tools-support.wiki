@@ -7,7 +7,6 @@
 ## Available Tools
 
 * [About Cut-Tools](<about-cut-tools>)
-* [Help](<command-index#TS\_DISPLAYHELP>)
 
 &nbsp;
 

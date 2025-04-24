@@ -6,9 +6,9 @@
 
 ## Available Tools
 
-* [Draw Multiline](<draw-multiline>)&nbsp;
-* [Draw Cut with multiple Gaps](<draw-cut-with-multiple-gaps>)&nbsp;
-* [Draw Single Cut](<draw-single-cut>)&nbsp;
+* [Draw Cut with multiple Gaps](<draw-cut-with-multiple-gaps>)
+* [Draw Multiline](<draw-multiline>)
+* [Draw Single Cut](<draw-single-cut>)
 
 &nbsp;
 

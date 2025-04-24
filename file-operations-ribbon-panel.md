@@ -6,7 +6,7 @@
 
 ## Available Tools
 
-* [Save to DXF](<save-to-dxf>)&nbsp;
+* [Save to DXF](<save-to-dxf>)
 
 &nbsp;
 

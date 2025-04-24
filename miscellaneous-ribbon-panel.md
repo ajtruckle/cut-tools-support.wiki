@@ -6,9 +6,10 @@
 
 ## Available Tools
 
-* [Add Glue Hatches](<add-glue-hatches>)&nbsp;
-* [Create New Viewport](<create-new-viewport>)&nbsp;
-* [Show Extents](<show-extents>)&nbsp;
+* [Add Glue Hatches](<add-glue-hatches>)
+* [Create New Viewport](<create-new-viewport>)
+* [Draw Counters](<draw-counters>)
+* [Show Extents](<show-extents>)
 
 &nbsp;
 

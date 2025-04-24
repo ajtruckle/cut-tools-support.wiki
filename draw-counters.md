@@ -22,6 +22,8 @@ This defines the width of each counter. You can manually enter a value or use th
 This value defines the distance the counter is offset from the crease rule. It must be entered manually.
 * **Min. Crease Length**\
 The minimum length a crease must have to be considered for counter generation. Default value is **10.0** units. Shorter crease lines will be ignored.
+* **Break at Intersections**\
+When enabled, the counters will detect intersections on the crease entities and take them into account. Default value is off.
 
 ### Actions
 

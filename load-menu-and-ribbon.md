@@ -12,7 +12,7 @@ Cut-Tools includes a dedicated **menu** and **ribbon** which includes all availa
 
 ![Custom Ribbon](<lib/Ribbon.png>)
 
-* [Lines and Arcs Ribbon Panel ](<lines-and-arcs-ribbon-panel>)
+* [Lines and Arcs Ribbon Panel](<lines-and-arcs-ribbon-panel>)
 
   * [Draw Multiline](<draw-multiline>)&nbsp;
   * [Draw Cut with multiple Gaps](<draw-cut-with-multiple-gaps>)&nbsp;
@@ -35,6 +35,7 @@ Cut-Tools includes a dedicated **menu** and **ribbon** which includes all availa
   * [Show Extents](<show-extents>)&nbsp;
   * [Add Glue Hatches](<add-glue-hatches>)&nbsp;
   * [Create New Viewport](<create-new-viewport>)&nbsp;
+  * [Draw Counters](<draw-counters>)&nbsp;
 
 * [File Operations Ribbon Panel](<file-operations-ribbon-panel>)&nbsp;
 

@@ -16,6 +16,16 @@ Note: The **Break at Intersections** option only applies to lines and linear seg
 
 ### Settings
 
+| Setting | Description |
+| --- | --- |
+| Material Thickness | Enter or select the material thickness. Used for calculating counter dimensions. |
+| Rule | Choose the rule type for crease design: - 2pt – Standard rule height. - 3pt – Taller rule. |
+| Counter Width | Manually enter or auto-calculate the counter width based on material thickness and rule. |
+| Counter Offset | Manually define the distance of the counter from the crease rule. |
+| Min. Crease Length | Minimum crease length for counter generation (default: 10.0 units). Shorter lines are ignored. |
+| Break at Intersections | Detects intersections on crease entities (lines and linear polyline segments). Default is off. |
+
+
 * **Material Thickness**\
 Enter or select the material thickness. This value is used when calculating appropriate counter dimensions.
 * **Rule**\

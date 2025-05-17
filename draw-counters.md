@@ -8,13 +8,9 @@ The **Draw Counters** dialog allows you to configure parameters for placing coun
 
 ### Supported Entities
 
-&nbsp;
-
 * Lines
 * Arcs
 * Polylines (including arc segments)
-
-&nbsp;
 
 Note: The **Break at Intersections** option only applies to lines and linear segments of polylines.
 
@@ -41,6 +37,6 @@ When enabled, the counters will detect intersections on the crease entities and 
 
 * **OK**\
 Applies the settings and generates the counters.
-> * **Note:** If counters already exist in the drawing, you will be prompted to delete them before proceeding. This prompt only appears if existing counters are detected.
+* **Note:** If counters already exist in the drawing, you will be prompted to delete them before proceeding. This prompt only appears if existing counters are detected.
 * **Cancel**\
 Closes the dialog without applying any changes.

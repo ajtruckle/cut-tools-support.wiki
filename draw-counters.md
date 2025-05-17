@@ -8,8 +8,8 @@ The **Draw Counters** dialog allows you to configure parameters for placing coun
 
 ### Supported Entities
 
-* Lines
 * Arcs
+* Lines
 * Polylines (including arc segments)
 
 Note: The **Break at Intersections** option only applies to lines and linear segments of polylines.

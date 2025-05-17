@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IconNew.png>)Version 1.11.0.0 (Released: 16-05-2025)
+
+* Updated the [TS\_DRAWCOUNTERS](<draw-counters>) routine to support arc entities and polyline arc segments.
+
 ## ![New Version Icon](<lib/IconNew.png>)Version 1.10.0.0 (Released: 15-04-2025)
 
 * Implement [TS\_DRAWCOUNTERS](<draw-counters>) routine.
